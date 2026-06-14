@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sentence Builder | BandBridge</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <a class="back-link" href="index.html">← 홈으로</a>
+
+    <header class="page-header">
+      <h1>Sentence Builder</h1>
+      <p>짧은 문장을 더 자연스럽고 IELTS스러운 문장으로 바꿔보세요.</p>
+    </header>
+
+    <section class="card">
+      <label for="sentenceInput">문장 입력</label>
+      <textarea id="sentenceInput" placeholder="예: I think environment is important."></textarea>
+
+      <label for="targetLevel">목표 레벨</label>
+      <select id="targetLevel">
+        <option value="A2">A2</option>
+        <option value="B1">B1</option>
+        <option value="B2">B2</option>
+        <option value="C1">C1</option>
+        <option value="IELTS">IELTS 7+</option>
+      </select>
+
+      <button id="upgradeBtn">✨ 문장 업그레이드</button>
+    </section>
+
+    <section class="card result-card" id="resultSection">
+      <h2>결과</h2>
+
+      <div class="result-box">
+        <h3>입력한 문장</h3>
+        <p id="basicSentence">-</p>
+      </div>
+
+      <div class="result-box">
+        <h3>업그레이드된 문장 (A2/B1/B2/C1/IELTS 7)</h3>
+        <p id="naturalSentence">-</p>
+      </div>
+
+      <div class="result-box">
+        <h3>설명</h3>
+        <p id="explanation">-</p>
+      </div>
+
+      <button id="saveBtn">저장하기</button>
+    </section>
+
+    <section class="card">
+      <h2>저장된 문장</h2>
+      <ul id="savedList"></ul>
+    </section>
+  </div>
+
+  <script src="sentence.js"></script>
+</body>
+</html>

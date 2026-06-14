@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Vocabulary | BandBridge</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <a class="back-link" href="index.html">← 홈으로</a>
+
+    <header class="page-header">
+      <h1>Smart Vocabulary</h1>
+      <p>A2 단어를 B1, B2, C1, IELTS 표현으로 확장해보세요.</p>
+    </header>
+
+    <section class="card">
+      <label for="wordInput">기본 단어 입력</label>
+      <input id="wordInput" type="text" placeholder="예: important, good, bad, people" />
+
+      <button id="searchWordBtn">단어 확장하기</button>
+    </section>
+
+      <button id="saveWordBtn">
+        ⭐ 현재 단어 저장
+      </button>
+
+    <section class="card result-card" id="vocabResult">
+      <h2>단어 확장 결과</h2>
+
+      <div class="vocab-table">
+        <div><strong>A2</strong><span id="a2Word">-</span></div>
+        <div><strong>B1</strong><span id="b1Word">-</span></div>
+        <div><strong>B2</strong><span id="b2Word">-</span></div>
+        <div><strong>C1</strong><span id="c1Word">-</span></div>
+        <div><strong>IELTS</strong><span id="ieltsWord">-</span></div>
+      </div>
+
+      <div class="result-box">
+        <h3>예문</h3>
+        <p id="exampleSentence">-</p>
+      </div>
+    </section>
+  </div>
+
+  <script src="vocabulary.js"></script>
+</body>
+</html>

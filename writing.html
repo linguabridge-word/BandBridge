@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Writing Practice | BandBridge</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <a class="back-link" href="index.html">← 홈으로</a>
+
+    <header class="page-header">
+      <h1>IELTS Writing Practice</h1>
+      <p>Task 2 에세이를 작성하고 BandBridge AI 첨삭을 준비합니다.</p>
+    </header>
+
+    <section class="card">
+      <h2>문제</h2>
+      <p id="promptMeta">문제를 불러와 주세요.</p>
+      <p id="promptQuestion" class="prompt-question">아래 버튼을 눌러 IELTS Writing 문제를 받아보세요.</p>
+      <button id="newPromptBtn">새 문제 받기</button>
+    </section>
+
+    <section class="card">
+      <div class="writing-top">
+        <span id="timerText">40:00</span>
+        <span id="writingWordCount">Words: 0</span>
+      </div>
+
+      <textarea id="essayInput" placeholder="여기에 IELTS Task 2 에세이를 작성해 주세요."></textarea>
+
+      <p id="wordGuide">250단어 이상 작성을 권장합니다.</p>
+
+      <div class="button-row">
+        <button id="startTimerBtn">타이머 시작</button>
+        <button id="resetTimerBtn">타이머 초기화</button>
+      </div>
+
+      <button id="feedbackBtn">기본 분석 받기</button>
+      <button id="aiFeedbackBtn">🤖 AI 첨삭 받기</button>
+    </section>
+
+    <section class="card result-card" id="writingResult">
+      <h2>Writing 분석 결과</h2>
+
+      <div class="band-card">
+        <span>예상 Band</span>
+        <strong id="estimatedBand">-</strong>
+      </div>
+
+      <div class="score-list">
+        <div>
+          <span>Task Response</span>
+          <strong id="taskScore">-</strong>
+        </div>
+        <div>
+          <span>Coherence & Cohesion</span>
+          <strong id="coherenceScore">-</strong>
+        </div>
+        <div>
+          <span>Lexical Resource</span>
+          <strong id="lexicalScore">-</strong>
+        </div>
+        <div>
+          <span>Grammar</span>
+          <strong id="grammarScore">-</strong>
+        </div>
+      </div>
+
+      <div class="result-box">
+        <h3>분석 요약</h3>
+        <p id="writingRecommendation">-</p>
+      </div>
+
+      <button id="saveWritingBtn">저장하기</button>
+    </section>
+
+    <section class="card result-card" id="aiResult">
+      <h2>🤖 BandBridge AI 첨삭</h2>
+
+      <div class="result-box">
+        <h3>상태</h3>
+        <p id="aiStatus">AI 첨삭 결과가 여기에 표시됩니다.</p>
+      </div>
+
+      <div class="result-box">
+        <h3>AI 피드백</h3>
+        <p id="aiFeedbackText">아직 첨삭 결과가 없습니다.</p>
+      </div>
+    </section>
+  </div>
+
+  <script src="writing-prompts.js"></script>
+  <script src="writing.js"></script>
+</body>
+</html>
